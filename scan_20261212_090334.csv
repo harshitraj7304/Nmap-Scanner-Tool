@@ -1,0 +1,4 @@
+host,hostname,host_state,port,protocol,port_state,service,version
+192.0.2.10,lab-host.example,up,22,tcp,open,ssh,OpenSSH 8.9
+192.0.2.10,lab-host.example,up,80,tcp,open,http,Apache httpd 2.4
+192.0.2.10,lab-host.example,up,23,tcp,closed,telnet,

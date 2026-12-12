@@ -1,0 +1,15 @@
+NETWORK DISCOVERY REPORT
+============================================================
+Target : SAMPLE (from test fixture, not a real scan)
+Scan   : parser demo
+Time   : sample
+Tool   : nmap_scanner.py (authorized use only)
+
+Host 192.0.2.10 (lab-host.example) [up]
+  PORT     STATE    SERVICE          VERSION
+  22/tcp   open     ssh              OpenSSH 8.9
+           note: SSH: use keys or strong passwords, disable root login
+  80/tcp   open     http             Apache httpd 2.4
+           note: HTTP is unencrypted; redirect to HTTPS
+
+Summary: 1 host(s), 2 open port(s).
