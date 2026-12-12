@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!-- TEST FIXTURE ONLY: hand-written sample to test the parser. Not a real scan result. -->
+<nmaprun><host><status state="up"/><address addr="192.0.2.10" addrtype="ipv4"/><hostnames><hostname name="lab-host.example"/></hostnames>
+<ports><port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="8.9"/></port>
+<port protocol="tcp" portid="80"><state state="open"/><service name="http" product="Apache httpd" version="2.4"/></port>
+<port protocol="tcp" portid="23"><state state="closed"/><service name="telnet"/></port></ports></host></nmaprun>
